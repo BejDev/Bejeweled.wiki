@@ -2,6 +2,6 @@
 
 - Himself65 
 
-- _Little_C
+- _LittleC_
 
 - ftm2001
